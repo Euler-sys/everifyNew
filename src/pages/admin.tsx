@@ -499,6 +499,7 @@ const AdminPage = () => {
       
     <ImageTable/>
     </div>
+    <p>Multi3</p>
     </>
   );
 };
